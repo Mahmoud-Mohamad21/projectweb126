@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/projectweb126/static/css/main.48ebe1c8.css",
+    "main.js": "/projectweb126/static/js/main.71fd13ff.js",
+    "static/js/787.28cb0dcd.chunk.js": "/projectweb126/static/js/787.28cb0dcd.chunk.js",
+    "static/media/banner3.png": "/projectweb126/static/media/banner3.bdadc53b702608a28d2e.png",
+    "static/media/headlights.jpg": "/projectweb126/static/media/headlights.d10b2e4740bd1ab07b0f.jpg",
+    "static/media/enginebay.jpeg": "/projectweb126/static/media/enginebay.35e5d602727fce1b3ed1.jpeg",
+    "static/media/mobileIcon.png": "/projectweb126/static/media/mobileIcon.a7b0afbacc69035d2a97.png",
+    "static/media/ceramiccoating.jpeg": "/projectweb126/static/media/ceramiccoating.fc7d1373fc46046f676c.jpeg",
+    "static/media/exteriorIcon.png": "/projectweb126/static/media/exteriorIcon.c85b9f0ec27d1f07ffc7.png",
+    "static/media/logo.png": "/projectweb126/static/media/logo.b110812b65181b0c05e6.png",
+    "static/media/interiorIcon.png": "/projectweb126/static/media/interiorIcon.3d7ec515cae3227520ee.png",
+    "static/media/exteriorwash.png": "/projectweb126/static/media/exteriorwash.70ff5c8ac4c15081dac5.png",
+    "static/media/paintcorrection.jpeg": "/projectweb126/static/media/paintcorrection.86863267610f55fe51be.jpeg",
+    "static/media/interiordeepcleaning.jpg": "/projectweb126/static/media/interiordeepcleaning.ef95e329c222ec016f98.jpg",
+    "index.html": "/projectweb126/index.html",
+    "main.48ebe1c8.css.map": "/projectweb126/static/css/main.48ebe1c8.css.map",
+    "main.71fd13ff.js.map": "/projectweb126/static/js/main.71fd13ff.js.map",
+    "787.28cb0dcd.chunk.js.map": "/projectweb126/static/js/787.28cb0dcd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.48ebe1c8.css",
+    "static/js/main.71fd13ff.js"
+  ]
+}
